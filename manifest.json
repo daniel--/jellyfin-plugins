@@ -8,6 +8,14 @@
         "category": "General",
         "versions": [
             {
+                "version": "0.2.4.0",
+                "changelog": "- Resume seeks are now checked against the player's progress and sent again, up to three times, if the player didn't jump to the saved position. Jellyfin for Android TV sometimes restarts the episode from the beginning instead of seeking.",
+                "targetAbi": "12.1.0.0",
+                "sourceUrl": "https://github.com/daniel--/jellyfin-smart-shuffle/releases/download/v0.2.4/smart-shuffle_0.2.4.0.zip",
+                "checksum": "9c393a7f9925f5bbff760623891339c5",
+                "timestamp": "2026-11-24T18:50:45Z"
+            },
+            {
                 "version": "0.2.3.0",
                 "changelog": "- Resume seeks and queue updates are now sent once the player reports that it is actually playing, instead of after a fixed delay, so players no longer ignore them. The resume delay setting is gone.",
                 "targetAbi": "12.1.0.0",
