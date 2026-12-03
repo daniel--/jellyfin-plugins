@@ -8,6 +8,14 @@
         "category": "General",
         "versions": [
             {
+                "version": "0.2.6.0",
+                "changelog": "- Resume seeks now wait for the player's own progress reports. Jellyfin raises an estimated progress event every second from the moment playback starts, and the plugin took those to mean the player was playing, so it sent every seek while the player was still loading the episode.",
+                "targetAbi": "12.1.0.0",
+                "sourceUrl": "https://github.com/daniel--/jellyfin-smart-shuffle/releases/download/v0.2.6/smart-shuffle_0.2.6.0.zip",
+                "checksum": "271807a79db1a1d016d0bc54b8c3394f",
+                "timestamp": "2026-12-03T17:40:25Z"
+            },
+            {
                 "version": "0.2.5.0",
                 "changelog": "- A resume seek is only sent again once two progress reports in a row show the player playing on from short of the saved position. 0.2.4 could seek twice, because players can report their old position for a few seconds after a seek that worked.",
                 "targetAbi": "12.1.0.0",
