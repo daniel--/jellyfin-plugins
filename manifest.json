@@ -8,6 +8,14 @@
         "category": "General",
         "versions": [
             {
+                "version": "0.2.7.0",
+                "changelog": "- A stop reported for an earlier attempt at an episode no longer cancels the resume seek. A player that fails to start an episode and tries again, as Jellyfin for Android TV does when direct play fails, reports the failed attempt's stop at the same moment as the new start, and the plugin took that stop to mean playback had ended.",
+                "targetAbi": "12.1.0.0",
+                "sourceUrl": "https://github.com/daniel--/jellyfin-smart-shuffle/releases/download/v0.2.7/smart-shuffle_0.2.7.0.zip",
+                "checksum": "50dd0a2000f14f2900b6afb3e71910d3",
+                "timestamp": "2026-12-07T21:32:33Z"
+            },
+            {
                 "version": "0.2.6.0",
                 "changelog": "- Resume seeks now wait for the player's own progress reports. Jellyfin raises an estimated progress event every second from the moment playback starts, and the plugin took those to mean the player was playing, so it sent every seek while the player was still loading the episode.",
                 "targetAbi": "12.1.0.0",
